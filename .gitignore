@@ -1,0 +1,862 @@
+# Terraform Files
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+terraform.rc
+.terraformrc
+
+# Terraform Plan Files
+*.tfplan
+*.tfplan.*
+
+# AWS Credentials
+.aws/
+aws-credentials
+*.pem
+*.key
+
+# SSH Keys
+id_rsa
+id_rsa.pub
+*.ppk
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Backup Files
+*.backup
+*.bak
+*.tmp
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Documentation Generated Files
+TERRAFORM.md
+
+# Cost Analysis
+.infracost/
+
+# Security Scan Results
+tfsec-results.json
+
+# Local Scripts
+local-*
+test-*
+
+# Temporary Files
+temp/
+tmp/
+
+# Archive Files
+*.zip
+*.tar.gz
+*.rar
+
+# Certificate Files
+*.crt
+*.cert
+*.ca-bundle
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Node.js (if using any JS tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if using any Python tools)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Go (if using any Go tools)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+vendor/
+
+# Docker
+.dockerignore
+Dockerfile.local
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# Helm
+*.tgz
+charts/
+
+# Local Configuration
+local.tf
+local.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive Data
+secrets/
+credentials/
+passwords.txt
+api-keys.txt
+
+# Test Files
+test-results/
+*.test
+
+# Coverage Reports
+coverage/
+*.coverage
+
+# Monitoring and Metrics
+metrics/
+monitoring/
+
+# Cache Directories
+cache/
+.cache/
+
+# Lock Files (except Terraform)
+package-lock.json
+yarn.lock
+Gemfile.lock
+Pipfile.lock
+poetry.lock
+
+# Build Artifacts
+build/
+dist/
+out/
+target/
+
+# Local Development
+.local/
+local/
+dev/
+development/
+
+# Backup and Recovery
+backup/
+restore/
+*.backup
+*.restore
+
+# Performance and Profiling
+*.prof
+*.pprof
+profile/
+
+# Documentation Drafts
+drafts/
+*.draft
+
+# Personal Notes
+notes.md
+NOTES.md
+todo.md
+TODO.md
+
+# Experimental Files
+experiment/
+experimental/
+playground/
+sandbox/
+
+# Archive and Compressed Files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Video and Audio Files
+*.mp4
+*.avi
+*.mov
+*.mp3
+*.wav
+
+# Image Files (if not needed)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.ico
+
+# Font Files
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# Large Data Files
+*.csv
+*.json
+*.xml
+*.yaml
+*.yml
+data/
+datasets/
+
+# Machine Learning Models
+*.model
+*.pkl
+*.h5
+*.pb
+models/
+
+# Jupyter Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# R Files
+.Rhistory
+.RData
+.Ruserdata
+
+# MATLAB Files
+*.mat
+*.fig
+*.slx
+
+# CAD Files
+*.dwg
+*.dxf
+*.step
+*.stp
+
+# 3D Model Files
+*.obj
+*.fbx
+*.blend
+*.3ds
+
+# Game Development
+*.unity
+*.unitypackage
+*.asset
+
+# Mobile Development
+*.apk
+*.ipa
+*.aab
+
+# Web Development
+*.min.js
+*.min.css
+bower_components/
+
+# PHP
+vendor/
+composer.lock
+
+# Ruby
+.bundle/
+Gemfile.lock
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Rust
+target/
+Cargo.lock
+
+# Swift
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+
+# Android
+*.apk
+*.aab
+build/
+.gradle/
+local.properties
+
+# iOS
+*.ipa
+Pods/
+Podfile.lock
+*.xcworkspace/
+*.xcodeproj/
+
+# Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# React Native
+node_modules/
+*.jsbundle
+*.bundle
+ios/build/
+android/app/build/
+
+# Electron
+dist/
+out/
+
+# Desktop Applications
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.msi
+*.exe
+
+# Browser Extensions
+*.crx
+*.xpi
+
+# Configuration Management
+ansible.cfg
+inventory
+host_vars/
+group_vars/
+
+# Monitoring Tools
+prometheus.yml
+grafana/
+
+# Load Testing
+*.jmx
+results/
+
+# Security Tools
+*.nessus
+*.nmap
+scan-results/
+
+# Network Tools
+*.pcap
+*.cap
+wireshark/
+
+# System Administration
+*.conf
+*.cfg
+*.ini
+system/
+
+# Virtualization
+*.vmdk
+*.vdi
+*.qcow2
+vagrant/
+.vagrant/
+
+# Cloud Configuration
+.aws/
+.azure/
+.gcp/
+cloud-config/
+
+# Infrastructure as Code
+packer/
+ansible/
+chef/
+puppet/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+circle.yml
+Jenkinsfile
+
+# Package Managers
+.npm/
+.yarn/
+.pip/
+.gem/
+
+# Language Servers
+.vscode/
+.idea/
+*.sublime-*
+
+# Terminal and Shell
+.bash_history
+.zsh_history
+.fish_history
+.shell_history
+
+# System Monitoring
+top.log
+htop.log
+system.log
+
+# Application Logs
+application.log
+error.log
+access.log
+debug.log
+
+# Database Dumps
+*.sql
+*.dump
+*.backup
+db_backup/
+
+# Message Queues
+rabbitmq/
+kafka/
+redis/
+
+# Search Engines
+elasticsearch/
+solr/
+
+# Web Servers
+nginx/
+apache/
+httpd/
+
+# Application Servers
+tomcat/
+jetty/
+weblogic/
+
+# Microservices
+service-mesh/
+istio/
+consul/
+
+# Serverless
+.serverless/
+sam/
+zappa/
+
+# Edge Computing
+cloudflare/
+fastly/
+cdn/
+
+# IoT and Edge
+iot/
+edge/
+sensors/
+
+# Blockchain
+blockchain/
+crypto/
+wallet/
+
+# AI and ML
+ai/
+ml/
+models/
+datasets/
+
+# Big Data
+hadoop/
+spark/
+kafka/
+storm/
+
+# Analytics
+analytics/
+metrics/
+reports/
+
+# Business Intelligence
+bi/
+dashboards/
+reporting/
+
+# Customer Relationship Management
+crm/
+salesforce/
+
+# Enterprise Resource Planning
+erp/
+sap/
+oracle/
+
+# Human Resources
+hr/
+payroll/
+
+# Financial
+finance/
+accounting/
+billing/
+
+# Legal and Compliance
+legal/
+compliance/
+audit/
+
+# Marketing
+marketing/
+campaigns/
+social-media/
+
+# Sales
+sales/
+leads/
+opportunities/
+
+# Support and Help Desk
+support/
+tickets/
+help-desk/
+
+# Quality Assurance
+qa/
+testing/
+test-results/
+
+# Documentation
+docs/
+documentation/
+manuals/
+
+# Training and Education
+training/
+education/
+courses/
+
+# Research and Development
+rd/
+research/
+prototypes/
+
+# Innovation and Experimentation
+innovation/
+experiments/
+labs/
+
+# Partnerships and Integrations
+partnerships/
+integrations/
+api/
+
+# Vendor and Third-Party
+vendor/
+third-party/
+external/
+
+# Licensing and Legal
+licenses/
+legal/
+contracts/
+
+# Intellectual Property
+ip/
+patents/
+trademarks/
+
+# Brand and Marketing Assets
+brand/
+logos/
+marketing-assets/
+
+# Media and Content
+media/
+content/
+assets/
+
+# Localization and Internationalization
+l10n/
+i18n/
+translations/
+
+# Accessibility
+a11y/
+accessibility/
+
+# Performance and Optimization
+performance/
+optimization/
+benchmarks/
+
+# Scalability and Load Testing
+scalability/
+load-testing/
+stress-testing/
+
+# Disaster Recovery and Business Continuity
+dr/
+bcp/
+backup/
+
+# Risk Management
+risk/
+risk-management/
+
+# Governance and Policy
+governance/
+policies/
+procedures/
+
+# Standards and Best Practices
+standards/
+best-practices/
+guidelines/
+
+# Architecture and Design
+architecture/
+design/
+blueprints/
+
+# Planning and Strategy
+planning/
+strategy/
+roadmap/
+
+# Project Management
+project-management/
+gantt/
+timelines/
+
+# Resource Management
+resource-management/
+capacity-planning/
+
+# Change Management
+change-management/
+releases/
+deployments/
+
+# Configuration Management
+configuration-management/
+config/
+settings/
+
+# Asset Management
+asset-management/
+inventory/
+
+# Service Management
+service-management/
+itil/
+
+# Incident Management
+incident-management/
+incidents/
+postmortems/
+
+# Problem Management
+problem-management/
+problems/
+root-cause-analysis/
+
+# Knowledge Management
+knowledge-management/
+wiki/
+kb/
+
+# Communication and Collaboration
+communication/
+collaboration/
+teams/
+
+# Social and Community
+social/
+community/
+forums/
+
+# Events and Conferences
+events/
+conferences/
+webinars/
+
+# Awards and Recognition
+awards/
+recognition/
+achievements/
+
+# Feedback and Reviews
+feedback/
+reviews/
+surveys/
+
+# Analytics and Reporting
+analytics/
+reporting/
+dashboards/
+
+# Business Intelligence
+bi/
+data-warehouse/
+etl/
+
+# Data Science
+data-science/
+data-analysis/
+statistics/
+
+# Machine Learning Operations
+mlops/
+ml-pipelines/
+model-management/
+
+# DevOps and Site Reliability Engineering
+devops/
+sre/
+infrastructure/
+
+# Platform Engineering
+platform-engineering/
+platform/
+internal-tools/
+
+# Cloud Native
+cloud-native/
+containers/
+kubernetes/
+
+# Edge Computing
+edge-computing/
+iot/
+sensors/
+
+# Quantum Computing
+quantum/
+quantum-computing/
+
+# Augmented and Virtual Reality
+ar/
+vr/
+xr/
+
+# Gaming and Entertainment
+gaming/
+entertainment/
+media/
+
+# Health and Wellness
+health/
+wellness/
+fitness/
+
+# Environment and Sustainability
+environment/
+sustainability/
+green-tech/
+
+# Social Impact
+social-impact/
+charity/
+non-profit/
+
+# Diversity and Inclusion
+diversity/
+inclusion/
+equity/
+
+# Ethics and Responsibility
+ethics/
+responsibility/
+fair-ai/
+
+# Privacy and Security
+privacy/
+security/
+gdpr/
+
+# Regulatory and Compliance
+regulatory/
+compliance/
+audits/
+
+# International and Global
+international/
+global/
+localization/
+
+# Future and Innovation
+future/
+innovation/
+emerging-tech/
+
+# Legacy and Migration
+legacy/
+migration/
+modernization/
+
+# Retirement and End-of-Life
+retirement/
+eol/
+decommission/

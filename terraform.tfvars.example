@@ -1,0 +1,39 @@
+# Terraform Variables Example File
+# Copy this file to terraform.tfvars and fill in your actual values
+# DO NOT commit terraform.tfvars to version control
+
+# AWS Credentials
+aws_access_key = "YOUR_AWS_ACCESS_KEY_HERE"
+aws_secret_key = "YOUR_AWS_SECRET_KEY_HERE"
+aws_region     = "us-east-1"
+
+# SSH Configuration
+key_name        = "terraform-key"
+public_key_path = "~/.ssh/id_rsa.pub"
+my_ip          = "YOUR_PUBLIC_IP_HERE/32"  # Example: "203.0.113.1/32"
+
+# EC2 Configuration
+instance_count = 2
+instance_type  = "t2.micro"
+
+# S3 Configuration
+s3_bucket_name = "your-unique-bucket-name-here"  # Must be globally unique
+
+# ECR Configuration
+ecr_repository_name = "my-app-repo"
+
+# RDS Configuration
+db_name     = "myappdb"
+db_username = "admin"
+db_password = "your-secure-password-here"  # Use a strong password
+
+# General Configuration
+environment  = "dev"
+project_name = "terraform-lab02"
+
+# Notes:
+# 1. Replace all placeholder values with your actual values
+# 2. Ensure S3 bucket name is globally unique
+# 3. Use a strong password for RDS
+# 4. Get your public IP from: curl ifconfig.me
+# 5. Generate SSH key pair: ssh-keygen -t rsa -b 4096
